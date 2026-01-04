@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feladatbank 5. osztály</title>
+    <style>
+        /* Általános beállítások és háttérkép */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* FONTOS: A képet hatter.jpg néven mentsd el a html fájl mellé! */
+            background-image: url('hatter.jpg'); 
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Fejléc stílusa - Barna színű */
+        header {
+            background-color: rgba(93, 64, 55, 0.95); 
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        /* Fő tartalom tárolója */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 20px;
+            /* Enyhén áttetsző fehér háttér */
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 5;
+        }
+
+        /* Szekciók címei */
+        h2 {
+            border-bottom: 3px solid #8d6e63;
+            padding-bottom: 10px;
+            margin-top: 30px;
+            color: #4e342e;
+        }
+
+        /* Irodalom szekció - Barna vonal és cím */
+        .literature-title {
+            border-color: #d84315; /* Maradt a narancsos keret megkülönböztetésnek */
+            color: #d84315;
+        }
+
+        /* Grid elrendezés */
+        .grid {
+            display: grid;
+            /* JAVÍTVA: auto-fill használata, hogy ne nyúljon meg az egyedüli kártya sem */
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        /* Kártyák stílusa */
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #5d4037;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        /* Gomb stílusa - Barna (Egységesítve) */
+        .btn {
+            display: inline-block;
+            background-color: #8d6e63; /* Egységes barna szín minden gombnak */
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-align: center;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+            box-shadow: 0 2px 5px rgba(141, 110, 99, 0.4);
+            /* Gomb igazítása alulra */
+            margin-top: auto; 
+        }
+
+        .btn:hover {
+            background-color: #6d4c41;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📚 Feladatbank 5. osztály</h1>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="literature-title">📖 Irodalom</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <div>
+                    <h3>Irodalom alapfogalmak</h3>
+                    <p><strong>Feladat:</strong> Gyakorold az irodalmi alapfogalmakat!</p>
+                </div>
+                <a href="https://learningapps.org/watch?v=pqpp7bsdk25" target="_blank" class="btn">Játék indítása</a>
+            </div>
+
+        </div>
+
+        <h2>🗣️ Nyelvtan</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <div>
+                    <h3>A hang útja</h3>
+                    <p><strong>Feladat:</strong> Ismered a hang útját? Húzd a megfelelő helyre a szavakat!</p>
+                </div>
+                <a href="https://9f99ht9xw4-del.github.io/ahangutja/" target="_blank" class="btn">Játék indítása</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Magánhangzók</h3>
+                    <p><strong>Feladat:</strong> Csoportosítsd a magánhangzókat a tanultak alapján!</p>
+                </div>
+                <a href="https://9f99ht9xw4-del.github.io/mghcsop/" target="_blank" class="btn">Játék indítása</a>
+            </div>
+            <div class="card">
+                <div>
+                    <h3>Szókártyák - A magyar betűk és hangok</h3>
+                    <p><strong>Feladat:</strong> Lépj be egy saját felhasználónévvel és gyakorold szókártyákkal a tananyagot!</p>
+                </div>
+                <a href="https://9f99ht9xw4-del.github.io/magyarabcflashcards/" target="_blank" class="btn">Játék indítása</a>
+            </div>
+ <div class="card">
+                <div>
+                    <h3>Mássalhangzótörvények </h3>
+                    <p><strong>Feladat:</strong> Csoportosítsd a mássalhangzótörvényeket!</p>
+                </div>
+                <a href="https://9f99ht9xw4-del.github.io/mshtorvenyek/" target="_blank" class="btn">Játék indítása</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
